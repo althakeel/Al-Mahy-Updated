@@ -1,0 +1,263 @@
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> my-nextjs-app@0.1.0 lint
+> eslint
+
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\about\page.tsx
+  237:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\about\team\[slug]\page.tsx
+  96:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\blogs\[slug]\page.tsx
+  94:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\blogs\page.tsx
+  160:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\dashboard\page.tsx
+   382:6   warning  React Hook useEffect has a missing dependency: 'loadAccessUsers'. Either include it or remove the dependency array                                                                                                                                                                       react-hooks/exhaustive-deps
+   442:6   warning  React Hook useEffect has a missing dependency: 'loadPublishedBlogs'. Either include it or remove the dependency array                                                                                                                                                                    react-hooks/exhaustive-deps
+   460:6   warning  React Hook useEffect has a missing dependency: 'loadAccessUsers'. Either include it or remove the dependency array                                                                                                                                                                       react-hooks/exhaustive-deps
+   504:13  warning  'approvalSave' is assigned a value but never used                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+  1472:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  1700:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  1706:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  1712:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  1718:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  1881:27  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  1891:27  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\expert-reports\page.tsx
+  14:9  warning  'isArabic' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\layout.tsx
+   7:25  warning  'getLocaleDirection' is defined but never used  @typescript-eslint/no-unused-vars
+   9:7   warning  'geistSans' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  14:7   warning  'geistMono' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\page.tsx
+  34:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\page.tsx:34:5
+  32 |
+  33 |   useEffect(() => {
+> 34 |     setReduceMotion(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+     |     ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  35 |   }, []);
+  36 |
+  37 |   useEffect(() => {  react-hooks/set-state-in-effect
+  63:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\page.tsx:63:7
+  61 |   useEffect(() => {
+  62 |     if (reduceMotion) {
+> 63 |       setYearsCount(38);
+     |       ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  64 |       return;
+  65 |     }
+  66 |                                               react-hooks/set-state-in-effect
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\[locale]\second-passport\[country]\page.tsx
+  876:10  warning  'getDailyVisuals' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\about\who-we-are\page.tsx
+  154:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  161:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  168:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\api\blogs\auto-daily\route.ts
+  107:10  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\api\imagekit\upload\route.ts
+  13:10  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\portal\page.tsx
+   20:7   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\app\portal\page.tsx:20:7
+  18 |   useEffect(() => {
+  19 |     if (!auth) {
+> 20 |       setStatus('unauthenticated');
+     |       ^^^^^^^^^ Avoid calling setState() directly within an effect
+  21 |       router.replace('/login');
+  22 |       return;
+  23 |     }  react-hooks/set-state-in-effect
+  105:13  error  Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    @next/next/no-html-link-for-pages
+  105:13  error  Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    @next/next/no-html-link-for-pages
+  105:13  error  Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    @next/next/no-html-link-for-pages
+  105:13  error  Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    @next/next/no-html-link-for-pages
+  105:13  error  Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    @next/next/no-html-link-for-pages
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\AboutSection.tsx
+  21:77  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\AboutSectionWithVideo.tsx
+  65:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\ClientLogosMarquee.tsx
+  55:7  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @next/next/no-img-element
+  73:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\ClientLogosMarquee.tsx:73:5
+  71 |
+  72 |   useEffect(() => {
+> 73 |     setReduceMotion(prefersReducedMotion());
+     |     ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  74 |   }, []);
+  75 |
+  76 |   return (  react-hooks/set-state-in-effect
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\FallbackImage.tsx
+  27:5  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\FormModal.tsx
+  207:96  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\GoogleReviews.tsx
+  94:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\Navbar.tsx
+  373:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  531:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\PricingPackagesCarousel.tsx
+  158:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\PricingPackagesCarousel.tsx:158:7
+  156 |   useEffect(() => {
+  157 |     if (!isDesktopCarousel) {
+> 158 |       setStageHeight(0);
+      |       ^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  159 |       return;
+  160 |     }
+  161 |  react-hooks/set-state-in-effect
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\ScrollReveal.tsx
+  37:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\ScrollReveal.tsx:37:7
+  35 |     const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+  36 |     if (media.matches) {
+> 37 |       setVisible(true);
+     |       ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  38 |       return;
+  39 |     }
+  40 |  react-hooks/set-state-in-effect
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\Stats.tsx
+  47:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\Stats.tsx:47:7
+  45 |     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  46 |     if (reducedMotion) {
+> 47 |       setCount(targetNumber);
+     |       ^^^^^^^^ Avoid calling setState() directly within an effect
+  48 |       return;
+  49 |     }
+  50 |  react-hooks/set-state-in-effect
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\TeamGrid.tsx
+  76:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\WhatsappBottomChat.tsx
+  100:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\webgl\HeroWebGLScene.tsx
+  25:24  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\webgl\HeroWebGLScene.tsx:25:24
+  23 |     for (let i = 0; i < count; i += 1) {
+  24 |       const i3 = i * 3;
+> 25 |       positions[i3] = (Math.random() - 0.5) * 18;
+     |                        ^^^^^^^^^^^^^ Cannot call impure function
+  26 |       positions[i3 + 1] = (Math.random() - 0.5) * 10;
+  27 |       positions[i3 + 2] = (Math.random() - 0.5) * 8;
+  28 |                        react-hooks/purity
+  26:28  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\webgl\HeroWebGLScene.tsx:26:28
+  24 |       const i3 = i * 3;
+  25 |       positions[i3] = (Math.random() - 0.5) * 18;
+> 26 |       positions[i3 + 1] = (Math.random() - 0.5) * 10;
+     |                            ^^^^^^^^^^^^^ Cannot call impure function
+  27 |       positions[i3 + 2] = (Math.random() - 0.5) * 8;
+  28 |
+  29 |       const mix = Math.random();                            react-hooks/purity
+  27:28  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\webgl\HeroWebGLScene.tsx:27:28
+  25 |       positions[i3] = (Math.random() - 0.5) * 18;
+  26 |       positions[i3 + 1] = (Math.random() - 0.5) * 10;
+> 27 |       positions[i3 + 2] = (Math.random() - 0.5) * 8;
+     |                            ^^^^^^^^^^^^^ Cannot call impure function
+  28 |
+  29 |       const mix = Math.random();
+  30 |       const color = gold.clone().lerp(soft, mix);  react-hooks/purity
+  29:19  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\src\components\webgl\HeroWebGLScene.tsx:29:19
+  27 |       positions[i3 + 2] = (Math.random() - 0.5) * 8;
+  28 |
+> 29 |       const mix = Math.random();
+     |                   ^^^^^^^^^^^^^ Cannot call impure function
+  30 |       const color = gold.clone().lerp(soft, mix);
+  31 |       colors[i3] = color.r;
+  32 |       colors[i3 + 1] = color.g;                                                       react-hooks/purity
+
+C:\Users\store\Downloads\Al-Mahy-main (1)\Al-Mahy-main\tailwind.config.js
+  2:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+✖ 52 problems (20 errors, 32 warnings)
+
